@@ -1,1 +1,1 @@
-[TODO]
+Tales of Zestiria "Fix" - Community Patch
